@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/appbg"
+    android:gravity="center">
+    
+ <Button
+        android:id="@+id/Wail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Wail"
+        android:textColor="@android:color/white"
+        android:background="#5498ff"
+        android:layout_marginBottom="12dp" /> <!-- Add margin between buttons -->
+
+    <Button
+        android:id="@+id/Yelp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Yelp" 
+        android:textColor="@android:color/white"
+        android:background="#5498ff"
+        android:layout_marginBottom="12dp" /> <!-- Add margin between buttons -->
+
+    <Button
+        android:id="@+id/Tone3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tone3"
+        android:textColor="@android:color/white"
+        android:background="#5498ff"
+        android:layout_marginBottom="12dp" /> <!-- Add margin between buttons -->
+
+	<Button
+	    android:id="@+id/OtoGlida"
+	    android:layout_width="wrap_content"
+	    android:layout_height="wrap_content"
+	    android:text="Ice Cream"
+	    android:textColor="@android:color/white"
+	    android:background="#5498ff"
+	    android:layout_marginBottom="12dp" />
+	    <!-- Add margin between buttons -->
+
+	<Button
+        android:id="@+id/horn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AIRHORN"
+        android:textColor="@android:color/white"
+        android:background="#5498ff"
+        android:layout_marginBottom="12dp" /> <!-- Add margin between buttons -->
+
+    <Button
+        android:id="@+id/Ambuwarning"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ambulance Warning"
+        android:textColor="@android:color/white"
+        android:background="#5498ff"
+        android:layout_marginBottom="12dp" /> <!-- Add margin between buttons -->  
+        
+
+    <Button
+        android:id="@+id/elsButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ELS - Lights"
+        android:textColor="@android:color/white"
+        android:background="#5498ff"
+        android:layout_marginBottom="12dp" /> <!-- Add margin between buttons -->
+
+    <Button
+        android:id="@+id/Stop"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Stop Siren"
+        android:textColor="@android:color/white"
+        android:background="#5498ff" />
+</LinearLayout>
